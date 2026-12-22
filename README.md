@@ -48,3 +48,7 @@ and place them next to `pomodoro.py` with these names:
 
 ## Shortcuts
 `Space` start/pause · `R` reset · `S` skip · `M` mute · `T` test alarm
+
+## License
+
+[MIT](LICENSE)
